@@ -5,7 +5,7 @@
 
 Bubble Sort repeatedly compares two neighbouring elements and swaps them when they are in the wrong order.  
 
-  ![Bubble-Sort-Example](assets/Bubble-sort.png)
+  ![Bubble-Sort-Example](../assets/Bubble-sort.png)
 
 ### How Bubble Sort works  
 Let's sort this array:
