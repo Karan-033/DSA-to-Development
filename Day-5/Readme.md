@@ -53,4 +53,3 @@ Now <code>low = 2</code> and <code>high = 1</code>. Since <code>low > high</code
   Auxiliary space: O(1) because the iterative algorithm uses only <code>low</code>, <code>high</code> and <code>mid</code>.  
   For example, with 1,024 elements, binary search needs at most about 11 comparisons to narrow the search down to one element. This is why   it can be much faster than linear search on large sorted arrays.
   
-### 6. 
